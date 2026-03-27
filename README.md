@@ -2,7 +2,7 @@
 
 Classifying 7 types of skin lesions from dermoscopic images using the HAM10000 dataset. The project compares CNN-based and Transformer-based architectures, and combines the two best-performing models in an ensemble.
 
-## Dataset
+## Dataset ــ https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/DBW86T,
 
 HAM10000 — 10,015 dermoscopic images across 7 classes:
 - Melanocytic Nevi
